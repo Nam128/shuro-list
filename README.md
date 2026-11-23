@@ -8,17 +8,17 @@ Software I actually use. Open-source tools that replace paid subscriptions, and 
 
 ## AI & LLMs
 
-- [Ollama](https://shuro-bvg.pages.dev/en/p/ollama/) - Run LLMs on your own machine. Once a model is downloaded, no subscription and no internet needed. Replaces ChatGPT Plus. `MIT` `⭐ 187k`
+- [Ollama](https://shuro-bvg.pages.dev/en/p/ollama/) - Run LLMs on your own machine. Once a model is downloaded, no subscription and no internet needed. Replaces ChatGPT Plus. `MIT` `⭐ 188k`
 - [Open WebUI](https://shuro-bvg.pages.dev/en/p/open-webui/) - A ChatGPT-style chat screen you host. Local models and APIs in one place. Replaces ChatGPT, Claude.ai. `Open WebUI License` `⭐ 159k`
-- [Appllama Skills](https://shuro-bvg.pages.dev/en/p/appllama-skills/) - Agent skills that study top-grossing apps and build native-quality mobile screens. `MIT` `⭐ 5.2k`
+- [Appllama Skills](https://shuro-bvg.pages.dev/en/p/appllama-skills/) - Agent skills that study top-grossing apps and build native-quality mobile screens. `MIT` `⭐ 5.6k`
 
 ## Automation
 
-- [n8n](https://shuro-bvg.pages.dev/en/p/n8n/) - Visual automation like Zapier. Self-host it and you are not billed per run. Replaces Zapier, Make. `Sustainable Use License` `⭐ 211k`
+- [n8n](https://shuro-bvg.pages.dev/en/p/n8n/) - Visual automation like Zapier. Self-host it and you are not billed per run. Replaces Zapier, Make. `Sustainable Use License` `⭐ 212k`
 
 ## Notes & docs
 
-- [AppFlowy](https://shuro-bvg.pages.dev/en/p/appflowy/) - Notion-style docs, databases and kanban, in an app that saves to your device first. Replaces Notion. `AGPL-3.0` `⭐ 79k`
+- [AppFlowy](https://shuro-bvg.pages.dev/en/p/appflowy/) - Notion-style docs, databases and kanban, in an app that saves to your device first. Replaces Notion. `AGPL-3.0` `⭐ 79.4k`
 
 ## Design
 
@@ -26,24 +26,24 @@ Software I actually use. Open-source tools that replace paid subscriptions, and 
 - [Appllama](https://shuro-bvg.pages.dev/en/p/appllama/) `Paid` - A searchable design library of onboarding flows, paywalls and home screens from top-grossing iOS apps.
 - [Mobbin](https://shuro-bvg.pages.dev/en/p/mobbin/) `Paid` - A design reference library of 600,000+ shipped app and web screens.
 - [Excalidraw](https://shuro-bvg.pages.dev/en/p/excalidraw/) - A hand-drawn style whiteboard. No install, no sign-up. Replaces Miro, FigJam. `MIT` `⭐ 136k`
-- [Penpot](https://shuro-bvg.pages.dev/en/p/penpot/) - An open-source design tool in the browser. Output stays web-standard. Replaces Figma. `MPL-2.0` `⭐ 62.4k`
+- [Penpot](https://shuro-bvg.pages.dev/en/p/penpot/) - An open-source design tool in the browser. Output stays web-standard. Replaces Figma. `MPL-2.0` `⭐ 62.6k`
 
 ## Photos & media
 
-- [Immich](https://shuro-bvg.pages.dev/en/p/immich/) - The Google Photos experience, with storage as big as your own disk. Replaces Google Photos, iCloud Photos. `AGPL-3.0` `⭐ 119k`
-- [Jellyfin](https://shuro-bvg.pages.dev/en/p/jellyfin/) - A free media server that streams your own movies and music to any device. Replaces Plex, Netflix. `GPL-2.0` `⭐ 59.4k`
+- [Immich](https://shuro-bvg.pages.dev/en/p/immich/) - The Google Photos experience, with storage as big as your own disk. Replaces Google Photos, iCloud Photos. `AGPL-3.0` `⭐ 120k`
+- [Jellyfin](https://shuro-bvg.pages.dev/en/p/jellyfin/) - A free media server that streams your own movies and music to any device. Replaces Plex, Netflix. `GPL-2.0` `⭐ 59.7k`
 
 ## Passwords & security
 
-- [Vaultwarden](https://shuro-bvg.pages.dev/en/p/vaultwarden/) - A lightweight password server that works with the official Bitwarden apps. Replaces 1Password, LastPass. `AGPL-3.0` `⭐ 70.8k`
+- [Vaultwarden](https://shuro-bvg.pages.dev/en/p/vaultwarden/) - A lightweight password server that works with the official Bitwarden apps. Replaces 1Password, LastPass. `AGPL-3.0` `⭐ 71.2k`
 
 ## Analytics
 
-- [Umami](https://shuro-bvg.pages.dev/en/p/umami/) - Cookie-free web analytics that fit on one screen. Replaces Google Analytics. `MIT` `⭐ 40.2k`
+- [Umami](https://shuro-bvg.pages.dev/en/p/umami/) - Cookie-free web analytics that fit on one screen. Replaces Google Analytics. `MIT` `⭐ 40.3k`
 
 ## PDF & documents
 
-- [Stirling-PDF](https://shuro-bvg.pages.dev/en/p/stirling-pdf/) - Merge, compress, OCR and sign PDFs on your own machine. No uploads. Replaces Adobe Acrobat, Smallpdf. `MIT` `⭐ 96.7k`
+- [Stirling-PDF](https://shuro-bvg.pages.dev/en/p/stirling-pdf/) - Merge, compress, OCR and sign PDFs on your own machine. No uploads. Replaces Adobe Acrobat, Smallpdf. `MIT` `⭐ 97.3k`
 
 ## License
 
